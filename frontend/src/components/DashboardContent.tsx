@@ -1,27 +1,7 @@
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
-import { Badge } from "@/components/ui/badge";
-import { Button } from "@/components/ui/button";
-import { Progress } from "@/components/ui/progress";
-import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
-import { 
-  TrendingUp, 
-  TrendingDown, 
-  AlertTriangle, 
-  CheckCircle, 
-  Upload, 
-  FileText, 
-  Users, 
-  Factory,
-  Leaf,
-  Zap,
-  Home,
-  Calculator,
-  Lightbulb,
-  DollarSign,
-  BarChart3,
-  Shield,
-  Database
-} from "lucide-react";
+import DomesticDashboard from "@/components/DomesticDashboard";
+import IndustryDashboard from "@/components/IndustryDashboard";
+import AdminDashboard from "@/components/AdminDashboard";
+import { Card, CardContent } from "@/components/ui/card";
 
 interface DashboardContentProps {
   userRole: "company" | "auditor" | "admin" | "domestic";
