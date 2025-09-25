@@ -40,6 +40,28 @@ export default {
           DEFAULT: "hsl(var(--success))",
           foreground: "hsl(var(--success-foreground))",
         },
+        eco: {
+          light: "hsl(120, 60%, 85%)",
+          DEFAULT: "hsl(120, 55%, 45%)", 
+          dark: "hsl(120, 65%, 25%)",
+          forest: "hsl(140, 70%, 30%)",
+          sage: "hsl(95, 40%, 60%)",
+          mint: "hsl(150, 50%, 75%)",
+        },
+        carbon: {
+          neutral: "hsl(210, 15%, 50%)",
+          low: "hsl(120, 70%, 45%)",
+          medium: "hsl(45, 85%, 55%)",
+          high: "hsl(0, 75%, 55%)",
+          offset: "hsl(200, 70%, 50%)",
+        },
+        energy: {
+          renewable: "hsl(120, 65%, 50%)",
+          solar: "hsl(45, 90%, 55%)",
+          wind: "hsl(200, 80%, 60%)",
+          hydro: "hsl(210, 85%, 65%)",
+          fossil: "hsl(15, 70%, 45%)",
+        },
         // Enhanced eco-themed colors for Carbon Platform
         eco: {
           light: "hsl(120, 60%, 85%)",
